@@ -4,7 +4,7 @@ Get packed extension from https://github.com/ramtejatadishetti/httpgnsclient/raw
 
 Go to url chrome://extensions/ in Chrome.
 
-Drag and drop the extension into this page.
+Drag and drop the downloaded extension into this page.
 
 
 ### Using developer mode in chrome:
