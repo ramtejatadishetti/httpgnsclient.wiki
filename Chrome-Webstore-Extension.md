@@ -1,0 +1,1 @@
+Get the extension from `https://chrome.google.com/webstore/detail/gns/folhanjnoflppobdabppgfpcollalpbe`
